@@ -1,8 +1,3 @@
-#!/usr/bin/env python3
-"""
-Build Zomato_Analysis_Report.pdf from the dataset and saved figures in outputs/.
-Run after the notebook, or run standalone (regenerates summary charts for the PDF).
-"""
 from __future__ import annotations
 
 import re
